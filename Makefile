@@ -1,5 +1,5 @@
 NAME=oc-ntp
-VERSION=0.19
+VERSION=0.20
 MAINTAINER='Artur Balanuta'
 DEPS := ntp ntpstat
 WORK_DIR=src
@@ -22,7 +22,6 @@ COMMON_FPM_ARGS=\
 	--maintainer $(MAINTAINER) \
 	--description $(DESCRIPTION) \
 	--config-files /etc/ntp.conf \
-	--deb-config /etc/ntp.conf \
 	--verbose
 
 .PHONY: package
